@@ -1,0 +1,240 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+    font-family: 'Poppins', sans-serif;
+
+    min-height: 100vh;
+
+    background:
+        url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=2070&auto=format&fit=crop')
+        center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+/* ESCURECER FUNDO */
+
+body::before{
+
+    content: '';
+
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(0,0,0,0.88),
+            rgba(0,0,0,0.65),
+            rgba(0,0,0,0.88)
+        );
+
+    z-index: 1;
+}
+
+/* CARD LOGIN */
+
+.login-container{
+
+    position: relative;
+    z-index: 10;
+}
+
+.login-card{
+
+    width: 420px;
+
+    background: rgba(0,0,0,0.78);
+
+    padding: 50px;
+
+    border-radius: 8px;
+
+    backdrop-filter: blur(4px);
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,0.5);
+}
+
+/* TITULO */
+
+.login-card h1{
+
+    color: white;
+
+    font-size: 34px;
+    font-weight: 700;
+
+    margin-bottom: 10px;
+}
+
+.login-card p{
+
+    color: #b3b3b3;
+
+    font-size: 14px;
+
+    margin-bottom: 30px;
+}
+
+/* INPUTS */
+
+.input-box{
+
+    margin-bottom: 20px;
+}
+
+.input-area{
+
+    width: 100%;
+    height: 58px;
+
+    background: #333;
+
+    border-radius: 4px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 16px;
+
+    border: 1px solid transparent;
+
+    transition: 0.3s;
+}
+
+.input-area:focus-within{
+
+    border-color: #e50914;
+}
+
+.input-area i{
+
+    color: #8c8c8c;
+
+    font-size: 15px;
+}
+
+.input-area input{
+
+    width: 100%;
+
+    background: transparent;
+
+    border: none;
+    outline: none;
+
+    color: white;
+
+    padding: 0 12px;
+
+    font-size: 15px;
+
+    font-family: 'Poppins';
+}
+
+.input-area input::placeholder{
+
+    color: #8c8c8c;
+}
+
+/* BOTÃO */
+
+button{
+
+    width: 100%;
+    height: 52px;
+
+    border: none;
+
+    border-radius: 4px;
+
+    background: #e50914;
+
+    color: white;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    margin-top: 10px;
+
+    transition: 0.3s;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+button:hover{
+
+    background: #c40812;
+}
+
+/* TEXTO */
+
+.extra{
+
+    margin-top: 18px;
+
+    color: #737373;
+
+    font-size: 14px;
+}
+
+.extra a{
+
+    color: white;
+
+    text-decoration: none;
+}
+
+.extra a:hover{
+
+    text-decoration: underline;
+}
+
+/* ERRO */
+
+#mensagem{
+
+    display: block;
+
+    margin-top: 18px;
+
+    color: #ff7070;
+
+    font-size: 14px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width: 500px){
+
+    .login-card{
+
+        width: 92%;
+
+        padding: 35px 25px;
+    }
+
+    .login-card h1{
+
+        font-size: 28px;
+    }
+}
